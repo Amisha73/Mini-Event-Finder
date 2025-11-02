@@ -37,7 +37,7 @@ A full-stack web application for discovering, creating, and joining local events
 
 1. **Clone the repository**
    ```
-   
+   git clone https://github.com/Amisha73/Mini-Event-Finder.git
    ```
 
 2. **Install backend dependencies**:
@@ -118,18 +118,6 @@ FullStack Assignment/
 │   └── .gitignore               # Git ignore for frontend
 └── README.md                    # This file
 ```
-
-## Contributing
-
-1. Fork the repository.
-2. Create a feature branch: `git checkout -b feature-name`.
-3. Make your changes and commit: `git commit -m 'Add feature'`.
-4. Push to the branch: `git push origin feature-name`.
-5. Open a pull request.
-
-## License
-
-This project is licensed under the ISC License. See the backend `package.json` for details.
 
 ## Acknowledgments
 
